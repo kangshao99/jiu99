@@ -31,7 +31,7 @@
     },
     {
       "key": "config",
-      "name": "🔧网盘┃授权扫码",
+      "name": "网盘┃授权扫码",
       "type": 3,
       "api": "csp_PanConfig",
       "searchable": 0,
@@ -42,7 +42,7 @@
     },
     {
       "key": "HJZhenCai",
-      "name": "🍎花卷┃网盘不卡4K",
+      "name": "花卷┃网盘4K",
       "type": 3,
       "api": "csp_HJZhenCai",
       "searchable": 1,
@@ -61,7 +61,7 @@
     },
     {
       "key": "csp_Wogg",
-      "name": "🧸玩偶┃网盘不卡4K",
+      "name": "玩偶┃网盘4K",
       "type": 3,
       "api": "csp_Gege",
       "quickSearch": 1,
@@ -73,7 +73,7 @@
     },
     {
       "key": "cy_hetunmanju",
-      "name": "🐡河豚┃漫剧",
+      "name": "河豚┃4K",
       "type": 3,
       "api": "csp_HetunManju",
       "group": "短剧",
@@ -83,7 +83,7 @@
     },
     {
       "key": "红果·短剧",
-      "name": "🍒红果┃短剧",
+      "name": "红果┃短剧",
       "type": 3,
       "api": "csp_HongGuo",
       "searchable": 1,
@@ -97,7 +97,7 @@
     },
     {
       "key": "华数",
-      "name": "🍒咖啡┃老剧",
+      "name": "咖啡┃4K",
       "type": 3,
       "api": "csp_JingCai",
       "searchable": 1,
@@ -110,7 +110,7 @@
     },
     {
       "key": "AppV7_Fz",
-      "name": "🐷猪猪┃影视",
+      "name": "猪猪┃4K",
 "type": 3,
       "api": "csp_AppV7",
       "searchable": 1,
@@ -121,7 +121,7 @@
     },
     {
       "key": "AppV7_Zjdr",
-      "name": "📺追剧┃影视",
+      "name": "追剧┃4K",
       "type": 3,
       "api": "csp_AppV7",
       "searchable": 1,
@@ -132,7 +132,7 @@
     },
     {
       "key": "AppV7_Dsx",
-      "name": "📦师兄┃影视",
+      "name": "师兄┃影视",
       "type": 3,
       "api": "csp_DaShiXiong",
       "searchable": 1,
@@ -143,7 +143,7 @@
     },
     {
       "key": "MaiTian",
-      "name": "🌾麦田┃影视",
+      "name": "麦田┃影视",
       "type": 3,
       "api": "csp_MaiTian",
       "searchable": 1,
@@ -154,7 +154,7 @@
     },
     {
       "key": "mtq",
-      "name": "🍊太奇┃影视",
+      "name": "蒙太奇┃4K",
       "type": 3,
       "api": "csp_Mtq",
       "searchable": 1,
@@ -167,7 +167,7 @@
     },
     {
       "key": "mino",
-      "name": "📱MiNO┃影视",
+      "name": "MiNO┃4K",
       "type": 3,
       "api": "csp_MiNO",
       "searchable": 1,
@@ -181,7 +181,7 @@
     },
     {
       "key": "AppRJ",
-      "name": "⚡秒播┃影视",
+      "name": "秒播┃影视",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -196,7 +196,7 @@
     },
     {
       "key": "symx",
-      "name": "🌿木兮┃影视",
+      "name": "木兮┃4K",
       "type": 3,
       "api": "csp_Symx",
       "searchable": 1,
@@ -211,7 +211,7 @@
     },
     {
       "key": "KanJuMe",
-"name": "🌍世界┃影视",
+"name": "世界┃影视",
       "type": 3,
       "api": "csp_KanJuMe",
       "searchable": 1,
@@ -225,7 +225,7 @@
     },
     {
       "key": "Mhdy",
-      "name": "🎬猎手┃影视",
+      "name": "猎手┃影视",
       "type": 3,
       "api": "csp_Mhdy",
       "searchable": 1,
@@ -237,7 +237,7 @@
     },
     {
       "key": "Mahua",
-      "name": "🍡麻花┃1080P",
+      "name": "麻花┃1080P",
       "type": 3,
       "api": "csp_Mahua",
       "searchable": 1,
@@ -247,7 +247,7 @@
     },
     {
       "key": "YunYun",
-      "name": "💠云韵┃1080P",
+      "name": "云韵┃1080P",
       "type": 3,
       "api": "csp_YunYun",
       "searchable": 1,
@@ -257,7 +257,7 @@
     },
     {
       "key": "dongpian",
-      "name": "📼懂片┃影视",
+      "name": "懂片┃影视",
       "type": 3,
       "api": "csp_DongPianDi",
       "searchable": 1,
@@ -267,7 +267,7 @@
     },
     {
       "key": "Gulu",
-      "name": "🌀咕噜┃影视",
+      "name": "咕噜┃4K",
       "type": 3,
       "api": "csp_Gulu",
       "searchable": 1,
@@ -281,7 +281,7 @@
     },
     {
       "key": "ShanJu",
-      "name": "⚡闪剧┃影视",
+      "name": "闪剧┃影视",
       "type": 3,
       "api": "csp_ShanJu",
       "searchable": 1,
@@ -293,7 +293,7 @@
     },
     {
       "key": "Gz360",
-      "name": "🌻瓜子┃影视",
+      "name": "瓜子┃影视",
       "type": 3,
       "api": "csp_GuaZi",
       "searchable": 1,
@@ -307,7 +307,7 @@
     },
     {
       "key": "YunDuo",
-      "name": "🦢大鹅┃影视",
+      "name": "大鹅┃4K",
       "type": 3,
       "api": "csp_YunDuo",
       "searchable": 1,
@@ -327,7 +327,7 @@
     },
     {
       "key": "hanju",
-      "name": "🇰🇷韩剧┃影视",
+      "name": "韩剧┃影视",
       "type": 3,
       "api": "csp_HanJuTV",
       "searchable": 1,
@@ -340,7 +340,7 @@
     },
     {
       "key": "JpysWorld",
-      "name": "🌏金牌┃1080P",
+      "name": "金牌┃1080P",
       "type": 3,
       "api": "csp_Jpys",
       "searchable": 1,
@@ -355,7 +355,7 @@
     },
     {
       "key": "xifan",
-      "name": "🥣稀饭┃动漫",
+      "name": "稀饭┃动漫",
       "type": 3,
       "api": "csp_XiFanAcg",
       "searchable": 1,
@@ -369,7 +369,7 @@
     },
     {
       "key": "共和国",
-      "name": "🚩国国┃动漫",
+      "name": "国国┃动漫",
       "type": 3,
       "api": "csp_Dmghg",
       "searchable": 1,
@@ -379,7 +379,7 @@
     },
     {
       "key": "Ciyuancheng",
-      "name": "🧚次元┃动漫",
+      "name": "囧次元┃动漫",
       "type": 3,
       "api": "csp_Ciyuancheng",
       "searchable": 1,
@@ -395,7 +395,7 @@
     },
     {
       "key": "AppXY",
-      "name": "🌟星丫┃短剧",
+      "name": "星丫┃短剧",
       "type": 3,
       "api": "csp_AppXY",
       "searchable": 1,
@@ -411,7 +411,7 @@
     },
     {
       "key": "直播",
-      "name": "📺电视┃直播",
+      "name": "电视┃直播",
       "type": 3,
       "api": "csp_MiGu",
       "searchable": 0,
@@ -473,7 +473,7 @@
     },
     {
       "key": "Bili",
-      "name": "📺哔哩┃番剧",
+      "name": "哔哩┃番剧",
       "type": 3,
       "api": "csp_Bili",
       "searchable": 1,
@@ -493,7 +493,7 @@
     },
     {
       "key": "App99",
-      "name": "🎭剧圈┃影视",
+      "name": "剧圈┃影视",
       "type": 3,
       "api": "csp_App99",
       "ext": {
@@ -512,7 +512,7 @@
     },
     {
       "key": "半日99",
-      "name": "🌞半日┃影视",
+      "name": "半日┃4K",
       "type": 3,
       "api": "csp_App99",
       "ext": {
@@ -530,7 +530,7 @@
 },
     {
       "key": "AppDramaPingguo",
-      "name": "🍏苹果┃影视",
+      "name": "苹果┃4K",
       "type": 3,
       "api": "csp_AppDramaV5",
       "searchable": 1,
@@ -554,7 +554,7 @@
     },
     {
       "key": "橘子",
-      "name": "🍊橘子┃影视",
+      "name": "橘汁┃4K",
       "type": 3,
 "api": "csp_AppDrama",
       "searchable": 1,
@@ -576,7 +576,7 @@
     },
     {
       "key": "Jianpian",
-      "name": "🎯荐片┃影视",
+      "name": "荐片┃影视",
       "type": 3,
       "api": "csp_Jianpian",
       "searchable": 1,
@@ -644,7 +644,7 @@
     },
     {
       "key": "南瓜视频APP",
-      "name": "🎃南瓜┃影视",
+      "name": "南瓜┃影视",
       "type": 3,
       "api": "csp_Lanlan",
       "ext": {
