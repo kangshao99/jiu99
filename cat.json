@@ -1,73 +1,73 @@
 {
-  "蜘蛛": "https://raw.githubusercontent.com/kangshao99/jiu99/main/spider.jar;md5;4B74171CFB485CC25E9B6678FAECE968",
-  "徽标": "https://i.guancha.cn/bbs/2026/10/31/20261031121318i8530aef7.jpg",
-  "壁纸": "https://www.yumus.cn/api/?brand=360&type=0",
-  "生命": [
+  "spider": "https://raw.githubusercontent.com/kangshao99/jiu99/main/spider.jar;md5;4B74171CFB485CC25E9B6678FAECE968",
+  "logo": "https://i.guancha.cn/bbs/2026/10/31/20261031121318i8530aef7.jpg",
+  "wallpaper": "https://www.yumus.cn/api/?brand=360&type=0",
+  "lives": [
     {
-      "名称": "📡央视频",
-      "URL": "https://mpimg.cn/down.php/caac7a6dae8f835257a11e7a11291bf2.txt",
-      "ua": "Mozilla/5.0(Windows NT10.0；Win64；x64)AppleWebKit/537.36(KHTML，如Gecko)Chrome/156.0.8066.0Safari/537.36",
-      "单击": "(函数(){var n=0，t=setInterval(){var E=文档.QuerySelector('.C-容器')，v=e&&e.__vue__；if(v&&typeof v.onInitPlayVideo==='功能'){clearInterval(t)；v.onInitPlayVideo()；}否则，如果(++n>50)clearInterval(t)；}，200)；})()",
-      "EPG": "http://epg.51zmt.top:8000/e.xml",
-      "徽标": "https://tb.zbds.top/logo/{name}.png",
-      "超时": 7
+      "name": "📡央视频",
+      "url": "https://mpimg.cn/down.php/caac7a6dae8f835257a11e7a11291bf2.txt",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8066.0 Safari/537.36",
+      "click": "(function(){var n=0,t=setInterval(function(){var e=document.querySelector('.c-container'),v=e&&e.__vue__;if(v&&typeof v.onInitPlayVideo==='function'){clearInterval(t);v.onInitPlayVideo();}else if(++n>50)clearInterval(t);},200);})()",
+      "epg": "http://epg.51zmt.top:8000/e.xml",
+      "logo": "https://tb.zbds.top/logo/{name}.png",
+      "timeout": 7
     }
   ],
-  "站点": [
+  "sites": [
     {
-      "键": "豆瓣",
-      "名称": "🎬豆瓣",
-      "类型": 3,
-      "api": "csp_豆瓣",
-      "可搜索": 0,
-      "快速搜索": 0,
-      "可过滤": 1,
-      "可更改": 0,
-      "外部": {
-        "丹母": 正确,
+      "key": "douban",
+      "name": "🎬豆瓣",
+      "type": 3,
+      "api": "csp_Douban",
+      "searchable": 0,
+"quickSearch": 0,
+      "filterable": 1,
+      "changeable": 0,
+      "ext": {
+        "danmu": true,
         "danmu_api": "https://dm.211.li/nonay"
       },
-      "组": "其他"
+      "group": "其他"
     },
     {
-      "键": "配置",
-      "名称": "🔧网盘┃授权扫码",
-      "类型": 3,
-      "api": 现在,我们需要一个新的系统.,
-      "可搜索": 0,
-      "外部": {
-        "丹母": 正确
+      "key": "config",
+      "name": "🔧网盘┃授权扫码",
+      "type": 3,
+      "api": "csp_PanConfig",
+      "searchable": 0,
+      "ext": {
+        "danmu": true
       },
-      "组": "工具"
+      "group": "工具"
     },
     {
-      "键": "HJZhenCai",
-      "名称": "🍎花卷┃网盘不卡4K",
-      "类型": 3,
-      "api": 没有任何的.,
-      "可搜索": 1,
-      "快速搜索": 1,
-      "可过滤": 0,
-      "外部": {
+      "key": "HJZhenCai",
+      "name": "🍎花卷┃网盘不卡4K",
+      "type": 3,
+      "api": "csp_HJZhenCai",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
         "site_urls": [
           "https://www.hjzhencai.top",
           "https://www.panhuajuan.cc",
           "https://www.aihuajuan.top"
         ],
-        "丹母": 正确,
+        "danmu": true,
         "danmu_api": "https://dm.211.li/nonay"
       },
-      "组": "网盘"
+      "group": "网盘"
     },
     {
-      "键": "csp_Wogg",
-      "名称": "🧸玩偶┃网盘不卡4K",
-      "类型": 3,
-      "api": 没有任何的,
-      "快速搜索": 1,
-      "可过滤": 1,
+      "key": "csp_Wogg",
+      "name": "🧸玩偶┃网盘不卡4K",
+      "type": 3,
+      "api": "csp_Gege",
+      "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15,
-      "changeable": 0,
+"changeable": 0,
       "ext": "eyJzaXRlX3VybHMiOiBbImh0dHBzOi8vd29nZ3Bhbi4zMzMyMzIueHl6LyJdLCAidG9rZW4iOiAiIiwgInVjQ29va2llIjogIiIsICJxdWFya0Nvb2tpZSI6ICIifQ==",
       "group": "待观察"
     },
@@ -111,7 +111,7 @@
     {
       "key": "AppV7_Fz",
       "name": "🐷猪猪┃影视",
-      "type": 3,
+"type": 3,
       "api": "csp_AppV7",
       "searchable": 1,
       "quickSearch": 1,
@@ -161,7 +161,7 @@
       "quickSearch": 0,
       "filterable": 1,
       "ext": {
-        "hide_unplayable": false
+"hide_unplayable": false
       },
       "group": "影视"
     },
@@ -211,7 +211,7 @@
     },
     {
       "key": "KanJuMe",
-      "name": "🌍世界┃影视",
+"name": "🌍世界┃影视",
       "type": 3,
       "api": "csp_KanJuMe",
       "searchable": 1,
@@ -261,7 +261,7 @@
       "type": 3,
       "api": "csp_DongPianDi",
       "searchable": 1,
-      "quickSearch": 1,
+"quickSearch": 1,
       "filterable": 1,
       "group": "影视"
     },
@@ -312,7 +312,7 @@
       "api": "csp_YunDuo",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
+"filterable": 1,
       "ext": {
         "host": "https://323433ssdfd.top",
         "finger": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
@@ -350,7 +350,7 @@
         "site": "https://yvyeigh.com",
         "danmu": true,
         "danmu_api": "https://dm.211.li/nonay"
-      },
+},
       "group": "影视"
     },
     {
@@ -401,7 +401,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 12,
+"timeout": 12,
       "genre": "shortdrama",
       "ext": {
         "danmu": true,
@@ -451,7 +451,7 @@
       "group": "体育"
     },
     {
-      "key": "Kanqiu",
+"key": "Kanqiu",
       "name": "⚽叭叭┃体育",
       "type": 3,
       "api": "csp_KanQiu",
@@ -497,7 +497,7 @@
       "type": 3,
       "api": "csp_App99",
       "ext": {
-        "host": "http://124.221.3.182:19987/app/bn",
+"host": "http://124.221.3.182:19987/app/bn",
         "LoginPath": "/app/log",
         "appkey": "d1f0c269eab74d93821fffc9befdbbba",
         "versionName": "1.2.0",
@@ -527,7 +527,7 @@
         "danmu_api": "https://dm.211.li/nonay"
       },
       "group": "影视"
-    },
+},
     {
       "key": "AppDramaPingguo",
       "name": "🍏苹果┃影视",
@@ -556,7 +556,7 @@
       "key": "橘子",
       "name": "🍊橘子┃影视",
       "type": 3,
-      "api": "csp_AppDrama",
+"api": "csp_AppDrama",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -586,7 +586,7 @@
       "style": {
         "type": "rect",
         "ratio": 1.333
-      },
+},
       "ext": {
         "site": "https://api.ztcgi.com",
         "danmu": true,
@@ -634,7 +634,7 @@
       "changeable": 0,
       "style": {
         "type": "oval",
-        "ratio": 1
+"ratio": 1
       },
       "ext": {
         "danmu": true,
@@ -664,8 +664,8 @@
         "newHost": "http://134.175.188.60:4491",
         "bizHost": "http://134.175.188.60:2025",
         "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsfgFYt5LTHeDslGbyQb836pa/f9FaJa20ZvU3rq2TaT4QxbhzMz0QlXhxyJA78VEooiFzNsOKJDFZAvAYGHid1BvTkqEmwaUD38WN/gOXWPevX20X13kbKlKctbTzqB6CsKLdxYyjB4awtF6o66cVFwLAjPmeePSxiSIoMKaO8jZakhHlPMhIgztAgd09eX+bSM6pve35k9CV5X2GSey7Dtth4DQz/NZVc8HGb79uhyrwH1h6IV3BKgOoqcpsHUcggoV1bJ3IIT0+WUMM8S9Yo2dh9T2EXc+gmIH0UAIxwKxmO1jTNzTDR7BvOCMnJQs5DIUx409BPdLdg4zg0SbmQIDAQAB",
-        "privateKey": "MIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCN9LrnN2+FFW9oTw5ySIQxClbNZyPQyXyueQmsJw9PELWamIvyrVDhsi2862Da83nXRwjzcBsuT3fSq4BETKfRpsOrI3xprN6HyB+aALoYJbdMt5p3liUeyaw9WNxGZ2VhJ+st6ThGNikKRinFgPkOKaocZgefK7MuKI/EJKrj/FFB1WUE1I1/TT5bkIFMmjc8dszKyqxNdDaRgNTNP1Xou0s/tRCgKpmc503wf2h46F94YK6tpbHvYKouCCKps5ieUu+eWsXZmLRfiM0iZQcD0K5wcbrMvWcS/KmElkWPsCOwErpd/EDgeIbVKtsoHPewG8fOta75iCcb8/J56VbZAgMBAAECggEBAI2+8WIvWIvq+3OMfUBgaJ8PU92GP50blAQjmCTuW7r3VF8qM5P+u+ShpkoePnhi5iawJ5/tMTbs4xjZZxrL8EbH3lnk9TYQB6RNkECWuTujbYSNURBYPHihp/sZ39ntJK3+zjbpyedR7Wj05oDwZ8BcmiABQVsOp7xPhD623m0G3wSYtv1bIeCc+vP8pc1kauCPXl5ZyNCUN6XZKH1mvRkGd+VP9hCYr5LOsPVvn3JM8yF5HUJbxltzZVU/m9WcN9D3lcJ9pqpKBd99G1l5zsN+U23+4VvwX8Qhj4ZkNlMCaNndj+6PvhPGMp4+cCpt94I3xh/OqjdrUAd6jnZpioECgYEA709jQ+yFCobRPKzT/PT6KsqVIJJn0FTMXVc1VP5Sn3t5NTQ+iLzOxQRcO1aTNFVgNKhIgsVnVlGh+1Oa2Zor3vXr1eQBjHCZ2zOH+2QdZbRk4GXoOsZ0d203H189SBCTVj20Zd8mL5csBvihIsMjKZ6R62k/mEyOLD+IVuh+axMCgYEAl9sxrVbU1bvGYgHkGWV7BkqYsezOXR65F3eRq8jbNV0YdYN7rnFCStllIJsMCzJBSs2rBD3lcY6/Tk2ThlFIVHVEhgjjRAUIrLHQBJrFKCSusDMGX39Ekk5DZa+5JNak5J7Ikon6klYtDa1G8PFQTJDKTDfQLm/NgryVFS4Np+MCgYEAljLAfcg8NEAroSZkIvbq8OKXOItLRxGB9u+eVIsO9nP7vi3dNdsy96rl7IRI/ea77DDW2eTmF+JChUiS/xJpiJXXADcL1cZyeobcSScr4EKZsdGkMQeP38kXeMRA5TMqFk3CJNIq2GHMS0/Pas8JCb0xnow/UupxrUnu24UumysCgYBKjYuLDVk6gZC45zLEISVQBmmG2LrLztySH9q9msO8JDNw5hdfoi0osChM5LH6ATc68VQnpfeyU6GqYL2vsNIw3M3CfDSPXWVP25BD4nQu7CtzR+m2ErZomdHO54GfC14y+51/DAyfsX02/L4aZm7E2ETpPHGRisQ7jjgnCNAdfwKBgQDSVzfLvsDi2UqbTjyEIeVYPfgm3Owo0fh79rKvinAainQHabVkAezx+RwiJdWeor/08WiyDjFZC86hJOH8gSMLZ2yJw6EVgHqLTvJ+nkYbk0LzvS2gS2h9lDnqOkkKGZBc5l8k/ScCytcDz3WUFEC2TV2CXDj89H14699s1SjpSw=="
-      },
+"privateKey": "MIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCN9LrnN2+FFW9oTw5ySIQxClbNZyPQyXyueQmsJw9PELWamIvyrVDhsi2862Da83nXRwjzcBsuT3fSq4BETKfRpsOrI3xprN6HyB+aALoYJbdMt5p3liUeyaw9WNxGZ2VhJ+st6ThGNikKRinFgPkOKaocZgefK7MuKI/EJKrj/FFB1WUE1I1/TT5bkIFMmjc8dszKyqxNdDaRgNTNP1Xou0s/tRCgKpmc503wf2h46F94YK6tpbHvYKouCCKps5ieUu+eWsXZmLRfiM0iZQcD0K5wcbrMvWcS/KmElkWPsCOwErpd/EDgeIbVKtsoHPewG8fOta75iCcb8/J56VbZAgMBAAECggEBAI2+8WIvWIvq+3OMfUBgaJ8PU92GP50blAQjmCTuW7r3VF8qM5P+u+ShpkoePnhi5iawJ5/tMTbs4xjZZxrL8EbH3lnk9TYQB6RNkECWuTujbYSNURBYPHihp/sZ39ntJK3+zjbpyedR7Wj05oDwZ8BcmiABQVsOp7xPhD623m0G3wSYtv1bIeCc+vP8pc1kauCPXl5ZyNCUN6XZKH1mvRkGd+VP9hCYr5LOsPVvn3JM8yF5HUJbxltzZVU/m9WcN9D3lcJ9pqpKBd99G1l5zsN+U23+4VvwX8Qhj4ZkNlMCaNndj+6PvhPGMp4+cCpt94I3xh/OqjdrUAd6jnZpioECgYEA709jQ+yFCobRPKzT/PT6KsqVIJJn0FTMXVc1VP5Sn3t5NTQ+iLzOxQRcO1aTNFVgNKhIgsVnVlGh+1Oa2Zor3vXr1eQBjHCZ2zOH+2QdZbRk4GXoOsZ0d203H189SBCTVj20Zd8mL5csBvihIsMjKZ6R62k/mEyOLD+IVuh+axMCgYEAl9sxrVbU1bvGYgHkGWV7BkqYsezOXR65F3eRq8jbNV0YdYN7rnFCStllIJsMCzJBSs2rBD3lcY6/Tk2ThlFIVHVEhgjjRAUIrLHQBJrFKCSusDMGX39Ekk5DZa+5JNak5J7Ikon6klYtDa1G8PFQTJDKTDfQLm/NgryVFS4Np+MCgYEAljLAfcg8NEAroSZkIvbq8OKXOItLRxGB9u+eVIsO9nP7vi3dNdsy96rl7IRI/ea77DDW2eTmF+JChUiS/xJpiJXXADcL1cZyeobcSScr4EKZsdGkMQeP38kXeMRA5TMqFk3CJNIq2GHMS0/Pas8JCb0xnow/UupxrUnu24UumysCgYBKjYuLDVk6gZC45zLEISVQBmmG2LrLztySH9q9msO8JDNw5hdfoi0osChM5LH6ATc68VQnpfeyU6GqYL2vsNIw3M3CfDSPXWVP25BD4nQu7CtzR+m2ErZomdHO54GfC14y+51/DAyfsX02/L4aZm7E2ETpPHGRisQ7jjgnCNAdfwKBgQDSVzfLvsDi2UqbTjyEIeVYPfgm3Owo0fh79rKvinAainQHabVkAezx+RwiJdWeor/08WiyDjFZC86hJOH8gSMLZ2yJw6EVgHqLTvJ+nkYbk0LzvS2gS2h9lDnqOkkKGZBc5l8k/ScCytcDz3WUFEC2TV2CXDj89H14699s1SjpSw=="
+},
       "group": "影视"
     },
     {
@@ -717,7 +717,7 @@
       "group": "其他"
     },
     {
-      "key": "push_agent",
+"key": "push_agent",
       "name": "📤推送┃授权",
       "type": 3,
       "api": "csp_Push",
@@ -778,7 +778,7 @@
       "regex": [
         "video/tos/cn"
       ]
-    },
+},
     {
       "name": "火山",
       "hosts": [
